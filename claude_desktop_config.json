@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy the mcpServers block into your Claude Desktop config.json. Update the path to match your machine.",
+  "_config_location_mac": "~/Library/Application Support/Claude/claude_desktop_config.json",
+  "_config_location_windows": "%APPDATA%\\Claude\\claude_desktop_config.json",
+  "mcpServers": {
+    "aria": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/aria-mcp/server/main.py"]
+    }
+  }
+}

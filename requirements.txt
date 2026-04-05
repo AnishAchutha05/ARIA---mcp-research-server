@@ -1,0 +1,7 @@
+mcp
+anthropic
+tavily-python
+httpx
+beautifulsoup4
+networkx
+python-dotenv
